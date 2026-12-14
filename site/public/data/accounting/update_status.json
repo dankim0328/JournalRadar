@@ -1,7 +1,7 @@
 {
-  "fromDate": "2026-11-06",
-  "throughDate": "2026-12-07",
-  "collectedAt": "2026-12-07T08:24:22.326696+00:00",
-  "fetchedPapers": 51,
+  "fromDate": "2026-11-16",
+  "throughDate": "2026-12-14",
+  "collectedAt": "2026-12-14T14:18:52.364313+00:00",
+  "fetchedPapers": 52,
   "aiEnabled": false
 }
